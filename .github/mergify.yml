@@ -24,14 +24,14 @@ pull_request_rules:
       - author=usommerl
       - title~=(?i)Update
       - body~=(?i)Configure Scala Steward for your repository
-      - status-success=ci
+      - check-success=ci
     actions:
       merge:
         method: merge
   - name: Automatically merge Dependabot PRs on CI success
     conditions:
       - author=dependabot[bot]
-      - status-success=ci
+      - check-success=ci
     actions:
       merge:
         method: merge
