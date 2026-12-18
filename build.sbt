@@ -11,7 +11,7 @@ val v = new {
   val http4s  = "0.23.38"
   val odin    = "0.14.0"
   val tapir   = "1.13.33"
-  val munit   = "1.3.6"
+  val munit   = "1.3.7"
   val munitCE = "2.2.1"
 }
 
